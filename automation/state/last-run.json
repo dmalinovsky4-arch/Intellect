@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-02T09:31:10.210Z",
-  "newJobs": [],
+  "generatedAt": "2026-12-02T19:32:31.509Z",
+  "newJobs": [
+    {
+      "source": "Google News - History Teacher Brooklyn",
+      "title": "Banned book lesson thrusts Oklahoma teacher into campaign - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWEzbzAtQmpQNFF4UlBQYTdfandfN191NWk2NERiVERNNGhUS3ZubEw0eVZpV0t4UlZ3dzJMNHRfQ3BtT1g4T1ZNRVpESnRjMXB1VmhJNVJIeDlqREFyWTRiUXZPb1duajZCaS0tVUVaZ0xLWDIzNzNlNWJnWkhtYk1Zck50RVF6aU82dWdmdVllREU2YkRrVG5zN1V1dE5zNlRFU0txVWFCX1JzY1Y4bw?oc=5",
+      "description": "Banned book lesson thrusts Oklahoma teacher into campaign Los Angeles Times",
+      "pubDate": "Sun, 06 Nov 2022 07:00:00 GMT"
+    }
+  ],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -12,13 +20,13 @@
     },
     {
       "name": "Google News - Social Studies Teacher NY",
-      "items": 10,
+      "items": 9,
       "kept": 0
     },
     {
       "name": "Google News - History Teacher Brooklyn",
-      "items": 10,
-      "kept": 0
+      "items": 14,
+      "kept": 1
     },
     {
       "name": "Indeed - Social Studies Teacher NY (may 403)",
