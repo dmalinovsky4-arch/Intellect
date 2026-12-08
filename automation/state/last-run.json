@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-08T00:50:23.107Z",
-  "newJobs": [
-    {
-      "source": "Google News - Social Studies Teacher NY",
-      "title": "The 'Colorblindness' of Schools Has 'Failed Children of Color' (Opinion) - Education Week",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQW02Z3hXN0pEckY1dEFkWjRVSEV6M1FPd0FWWTQzOEZ3Q2JpWW01Y2wxVWw3d0hOdVhSLWo2V0FZc0xKZE1yNGlVQUdjNURNZmtvSU84LVRpMm1lRmdqR3NNWl9zZ2hFSmxyOTJiR2c2RmM4NU4zMXZkZVpKWndtaUpQR2xjNGNNaGFDZ2VHWnJibzdHek1MdWpRTVRUVUIzWWJqVXFwSFZWQUZRcVJfbEJRbGtNQQ?oc=5",
-      "description": "The 'Colorblindness' of Schools Has 'Failed Children of Color' (Opinion) Education Week",
-      "pubDate": "Sat, 07 Sep 2019 07:00:00 GMT"
-    }
-  ],
+  "generatedAt": "2026-12-08T09:17:00.397Z",
+  "newJobs": [],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -21,7 +13,7 @@
     {
       "name": "Google News - Social Studies Teacher NY",
       "items": 49,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Google News - History Teacher Brooklyn",
