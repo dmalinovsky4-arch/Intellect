@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-16T20:26:42.173Z",
-  "newJobs": [],
+  "generatedAt": "2026-12-17T04:08:48.941Z",
+  "newJobs": [
+    {
+      "source": "Google News - Social Studies Teacher NY",
+      "title": "UFT college and career fairs - United Federation of Teachers (UFT)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYU5PZ25tSlJOel91SGhxNUs0Z2l3Y252R3VZQmxVUkR4blk0NXVMM2ZXMzhxQWlSazI3Y1ZwV0ZaTHBMZVBpMUEzM2hTWlBib2o5VzBlRk9uVGIzT2hLTWE5cnJkbkRyZkJCUzMyYjFiemlKN21yWlREd3RHUEtueDRB?oc=5",
+      "description": "UFT college and career fairs United Federation of Teachers (UFT)",
+      "pubDate": "Thu, 18 Dec 2025 08:00:00 GMT"
+    }
+  ],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -12,8 +20,8 @@
     },
     {
       "name": "Google News - Social Studies Teacher NY",
-      "items": 50,
-      "kept": 0
+      "items": 51,
+      "kept": 1
     },
     {
       "name": "Google News - History Teacher Brooklyn",
