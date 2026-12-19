@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-19T03:25:30.663Z",
-  "newJobs": [],
+  "generatedAt": "2026-12-19T16:04:39.610Z",
+  "newJobs": [
+    {
+      "source": "Google News - Social Studies Teacher NY",
+      "title": "Guinness World Record holder for the longest career as a social studies teacher - Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmpSMFRRdXhUR0t4d29qYnlaX2tEWDNYbGxEejlYZ0MwbzFoNk9URWVUUTV5NHlNVDdBTDIxTkVOQ2l5TWtzcnZwdV9LaFFsZTZpaThkTDRYTW9tZjZEUlluNXpKdTJKNnlQeUlfbUJORnFJWVhhejNwTTZTUXpWN3RMNWpjcGwzQlpIY0owbWFqcFlGWUJ2N0VnYlZ0emk1VS1ZMkJDdE9neTI4OVQxZ3NfejdUS1VGRFhUZS1xZjBRU3J0cU9fMHIxYlB2ZzB6?oc=5",
+      "description": "Guinness World Record holder for the longest career as a social studies teacher Daily Herald",
+      "pubDate": "Sat, 11 Mar 2023 08:00:00 GMT"
+    }
+  ],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -12,8 +20,8 @@
     },
     {
       "name": "Google News - Social Studies Teacher NY",
-      "items": 52,
-      "kept": 0
+      "items": 53,
+      "kept": 1
     },
     {
       "name": "Google News - History Teacher Brooklyn",
