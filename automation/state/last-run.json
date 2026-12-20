@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-20T03:04:50.437Z",
-  "newJobs": [
-    {
-      "source": "Google News - Social Studies Teacher NY",
-      "title": "Philadelphia School district seeks to fire social studies curriculum director amid antisemitism concerns - Inquirer.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYmtZakNzeDQ5eDdHMFVLdks5RERQYjI0T0d6UmJHLURMdVNQRDRoeXpCWF9OSmtnNEdKM214Rm5WYXVZbVltWUhGYUd2RmJZUVVpUXJLZnhNbTgxMHBiU1hpYVI2WFZCZTkyN0tYVlNoZ3d6azR2M0hVT0IteGdSMGo2b2JGSVh2NWZ4UWR3VDk3Y1JyRjU0aHgyY2R2QmZtVERYV3dNX2dqczMtdDhfYWl0Q2lQcFVqMVMzblRrdUlPV0ZyNFhIUzFOZ1ZwUTNJUFM0ZUNrdUkzWEIyeEI3SnBKTURCR3M?oc=5",
-      "description": "Philadelphia School district seeks to fire social studies curriculum director amid antisemitism concerns Inquirer.com",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT"
-    }
-  ],
+  "generatedAt": "2026-12-20T16:21:30.272Z",
+  "newJobs": [],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -21,7 +13,7 @@
     {
       "name": "Google News - Social Studies Teacher NY",
       "items": 52,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Google News - History Teacher Brooklyn",
