@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:18:33.767Z",
-  "newJobs": [
-    {
-      "source": "Google News - Social Studies Teacher NY",
-      "title": "Oceanside UFSD Social Studies Teacher Named 2021 New York State Teacher of the Year - New York State Education Department (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXEwazNwN1lNSldhWjZvSHAwWGRLZi1jS1h1MVp6X3NMSy1zRmR0anZBbDNqLWdzWXFVU24zRkl0dHJUY1oycHkyUkZfY3l0ekxZaF9xN1JBNFd3alNGX0tDM0lLOWtWQXVlQkQ0V2U4bWs2NVhUTXhjc1FWQUt3OWNoQXR6YVRwN3g4dnY0cjdiSEFrazZIbEVJb2Q0dG1Gc2hIRmx5dXhIbngy?oc=5",
-      "description": "Oceanside UFSD Social Studies Teacher Named 2021 New York State Teacher of the Year New York State Education Department (.gov)",
-      "pubDate": "Mon, 14 Sep 2020 07:00:00 GMT"
-    }
-  ],
+  "generatedAt": "2026-12-23T18:15:55.136Z",
+  "newJobs": [],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -20,8 +12,8 @@
     },
     {
       "name": "Google News - Social Studies Teacher NY",
-      "items": 57,
-      "kept": 1
+      "items": 56,
+      "kept": 0
     },
     {
       "name": "Google News - History Teacher Brooklyn",
