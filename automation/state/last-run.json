@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:15:55.136Z",
+  "generatedAt": "2026-12-24T04:25:54.038Z",
   "newJobs": [],
   "sources": [
     {
@@ -12,12 +12,11 @@
     },
     {
       "name": "Google News - Social Studies Teacher NY",
-      "items": 56,
-      "kept": 0
+      "error": "HTTP 429"
     },
     {
       "name": "Google News - History Teacher Brooklyn",
-      "items": 12,
+      "items": 16,
       "kept": 0
     },
     {
