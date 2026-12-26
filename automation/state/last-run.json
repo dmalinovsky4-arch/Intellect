@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-25T17:58:00.775Z",
-  "newJobs": [],
+  "generatedAt": "2026-12-26T04:02:40.618Z",
+  "newJobs": [
+    {
+      "source": "Google News - Social Studies Teacher NY",
+      "title": "Video: Teachers Learn How to Use Popular Musical ‘Hamilton’ in the Classroom - Education Week",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa0R5djI1Mmo5TmRPQnpNQTdsdmVvanFwc1c4YjVSODZzVWpkM21vZ1ItNzV2Zkd4NmJvOG1CS3hiMEF1b0lrSW5hbmJKNXZzbVFIN1hxdHdHU0pZQXRncWVlLVpqenphMnF4Q04tY3lFaGNpOGxIMG02VFFJWFRiTFRGNlo1YlVqb2VjV3lSRDJyMjZOTS03TVpkY0pyajdUWWlFRkdmLWJ6QWx1RlBaN1ZVNl9pbTI2dlRGM01XOA?oc=5",
+      "description": "Video: Teachers Learn How to Use Popular Musical ‘Hamilton’ in the Classroom Education Week",
+      "pubDate": "Mon, 03 Apr 2017 07:00:00 GMT"
+    }
+  ],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -13,11 +21,11 @@
     {
       "name": "Google News - Social Studies Teacher NY",
       "items": 56,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Google News - History Teacher Brooklyn",
-      "items": 17,
+      "items": 16,
       "kept": 0
     },
     {
