@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T16:59:45.941Z",
-  "newJobs": [],
+  "generatedAt": "2026-12-27T03:45:21.009Z",
+  "newJobs": [
+    {
+      "source": "Google News - History Teacher Brooklyn",
+      "title": "US teacher shortage is leading uncertified educators into classrooms - Daily Mail",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkRXUWFGSGVPZHktcUJQYUpGTjg2bWl3SldlSVN6NFZBeEd5ZGtkR24xc0VHVG40RGFIalc3RXltTVNhengzY0N3VzNLRXloblBwR1MtMGRZWHhDZzRJblhjYTVHQUJObDBCd3pkSEFUZjJnLW9rRGNYVGpZcTJJaGdQXzB2dEpucm9tUnExUEg1UFhFNXJVdWFZUDdHVjdfZ0d2S3hsVE5pQmU5bmYw?oc=5",
+      "description": "US teacher shortage is leading uncertified educators into classrooms Daily Mail",
+      "pubDate": "Tue, 14 May 2024 07:00:00 GMT"
+    }
+  ],
   "sources": [
     {
       "name": "Reddit r/TeachingJobs",
@@ -12,11 +20,13 @@
     },
     {
       "name": "Google News - Social Studies Teacher NY",
-      "error": "HTTP 503"
+      "items": 55,
+      "kept": 0
     },
     {
       "name": "Google News - History Teacher Brooklyn",
-      "error": "HTTP 503"
+      "items": 16,
+      "kept": 1
     },
     {
       "name": "Indeed - Social Studies Teacher NY (may 403)",
